@@ -1,0 +1,51 @@
+<svg width="1280" height="1280" viewBox="0 0 1280 1280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="1280" fill="white"/>
+  <path d="M641.655 187L538 262.5V498L594.5 580.5L641.655 547V187Z" fill="url(#greenMain)"/>
+  <path d="M665.5 288L665.5 475.5L729.5 581V334L665.5 288Z" fill="url(#greenSecondary)"/>
+  <path d="M363 380H453L561 546L522 588L363 380Z" fill="url(#greenLeft)"/>
+  <path d="M797 380H889L757 587L718 547L797 380Z" fill="url(#greenRight)"/>
+  <path d="M558 546L640 451L840 637L642 522L446 637L558 546Z" fill="url(#goldRoof)"/>
+  <path d="M560 546L640 451L721 546L640 651L560 546Z" fill="white"/>
+  <path d="M603 536H634V567H603V536Z" fill="url(#goldWindow)"/>
+  <path d="M646 536H677V567H646V536Z" fill="url(#goldWindow)"/>
+  <path d="M603 579H634V610H603V579Z" fill="url(#goldWindow)"/>
+  <path d="M646 579H677V610H646V579Z" fill="url(#goldWindow)"/>
+  <path d="M560 546L640 651L718 546L757 587L640 777L522 588L560 546Z" fill="url(#greenBottom)"/>
+  <text x="640" y="915" text-anchor="middle" fill="#034C46" font-family="Georgia, 'Times New Roman', serif" font-size="170" letter-spacing="18">VIRELLO</text>
+  <line x1="155" y1="967" x2="336" y2="967" stroke="#B6812C" stroke-width="8"/>
+  <line x1="944" y1="967" x2="1125" y2="967" stroke="#B6812C" stroke-width="8"/>
+  <text x="640" y="1015" text-anchor="middle" fill="#B6812C" font-family="Arial, Helvetica, sans-serif" font-size="72" letter-spacing="24">PROPERTY</text>
+  <text x="640" y="1085" text-anchor="middle" fill="#0C514A" font-family="Arial, Helvetica, sans-serif" font-size="38" letter-spacing="10">FIND YOUR SPACE, BUILD YOUR LIFE</text>
+  <defs>
+    <linearGradient id="greenMain" x1="471" y1="187" x2="746" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B5C4F"/>
+      <stop offset="1" stop-color="#023F3D"/>
+    </linearGradient>
+    <linearGradient id="greenSecondary" x1="619" y1="256" x2="773" y2="664" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#147763"/>
+      <stop offset="1" stop-color="#0B544C"/>
+    </linearGradient>
+    <linearGradient id="greenLeft" x1="368" y1="372" x2="625" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#023F3D"/>
+      <stop offset="1" stop-color="#065750"/>
+    </linearGradient>
+    <linearGradient id="greenRight" x1="900" y1="360" x2="650" y2="670" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F9F84"/>
+      <stop offset="1" stop-color="#0C5D54"/>
+    </linearGradient>
+    <linearGradient id="greenBottom" x1="487" y1="557" x2="747" y2="779" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#01423D"/>
+      <stop offset="1" stop-color="#0A5A53"/>
+    </linearGradient>
+    <linearGradient id="goldRoof" x1="455" y1="634" x2="814" y2="421" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B6B1D"/>
+      <stop offset="0.5" stop-color="#F0D28E"/>
+      <stop offset="1" stop-color="#A87020"/>
+    </linearGradient>
+    <linearGradient id="goldWindow" x1="603" y1="536" x2="677" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C28A33"/>
+      <stop offset="0.5" stop-color="#F1D18C"/>
+      <stop offset="1" stop-color="#A16A1E"/>
+    </linearGradient>
+  </defs>
+</svg>
