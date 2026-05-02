@@ -82,7 +82,7 @@ export default function PropertyMap({ locations }: PropertyMapProps) {
 
   return (
     <div
-      className="overflow-hidden rounded-2xl border border-slate-200 shadow-sm"
+      className="relative z-0 overflow-hidden rounded-2xl border border-slate-200 shadow-sm"
       role="img"
       aria-label="Peta lokasi properti Virello di Jabodetabek"
     >

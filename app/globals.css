@@ -20,6 +20,14 @@ body {
   color: var(--foreground);
 }
 
+.leaflet-container,
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom,
+.leaflet-control {
+  z-index: 0 !important;
+}
+
 * {
   box-sizing: border-box;
 }
