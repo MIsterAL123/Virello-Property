@@ -41,18 +41,18 @@ export default function TrustBar() {
       <div className="container-shell">
         <div
           ref={ref}
-          className="flex gap-4 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4"
         >
           {stats.map((stat, index) => (
             <div
               key={stat.label}
-              className="min-w-[220px] flex-1 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm"
+              className="group rounded-2xl border border-slate-100 bg-white p-4 sm:p-6 shadow-sm hover:shadow-md hover:border-primary/20 hover:scale-[1.02] transition-all"
             >
-              <p className="text-3xl font-bold text-primary">
+              <p className="text-2xl sm:text-3xl font-bold text-primary">
                 {counts[index]}
                 {stat.suffix}
               </p>
-              <p className="mt-2 text-sm font-medium text-charcoal">
+              <p className="mt-1.5 sm:mt-2 text-xs sm:text-sm font-medium text-charcoal leading-snug">
                 {stat.label}
               </p>
             </div>

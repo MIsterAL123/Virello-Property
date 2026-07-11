@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import { ArrowRight, Sparkles } from "lucide-react";
+import { motion } from "framer-motion";
 import Badge from "@/components/ui/Badge";
 
 const whatsappUrl =
@@ -20,70 +23,119 @@ function WhatsAppIcon() {
 
 export default function HeroSection() {
   return (
-    <section id="beranda" className="section-padding bg-hero-grid">
+    <section id="beranda" className="section-padding bg-hero-grid overflow-hidden">
       <div className="container-shell">
-        <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="max-w-2xl">
-            <div className="inline-flex max-w-full items-center gap-3 rounded-full border border-primary/15 bg-white/90 px-3 py-2 pr-4 shadow-sm backdrop-blur">
-              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-light text-primary">
-                <Sparkles className="h-4 w-4" />
+        <div className="grid items-center gap-8 md:gap-12 lg:grid-cols-2">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="max-w-2xl"
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="inline-flex max-w-full items-center gap-2 sm:gap-3 rounded-full border border-primary/15 bg-white/90 px-3 py-2 pr-4 shadow-sm backdrop-blur hover:shadow-md hover:border-primary/25 transition-all"
+            >
+              <div className="flex h-7 w-7 sm:h-8 sm:w-8 shrink-0 items-center justify-center rounded-full bg-primary-light text-primary">
+                <Sparkles className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
               </div>
-              <div className="flex min-w-0 items-center gap-3">
-                <span className="hidden h-px w-8 bg-gradient-to-r from-gold to-primary/30 sm:block" />
-                <p className="truncate text-sm font-semibold tracking-[0.01em] text-navy sm:whitespace-normal">
+              <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+                <span className="hidden h-px w-6 sm:w-8 bg-gradient-to-r from-gold to-primary/30 sm:block" />
+                <p className="text-xs sm:text-sm font-semibold tracking-[0.01em] text-navy leading-relaxed">
                   Rumah pertama yang terasa aman, jelas, dan masuk akal
                 </p>
               </div>
-            </div>
-            <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-tight text-navy md:text-5xl">
-              Miliki Rumah Impian di Lokasi Strategis Mulai 300 Jutaan
-            </h1>
-            <p className="mt-5 max-w-2xl text-base leading-8 text-charcoal md:text-lg">
+            </motion.div>
+
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="mt-6 max-w-3xl text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-navy"
+            >
+              Miliki Rumah Impian di Lokasi Strategis Mulai{" "}
+              <span className="bg-gradient-to-r from-primary to-primary-dark bg-clip-text text-transparent">
+                300 Jutaan
+              </span>
+            </motion.h1>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              className="mt-4 sm:mt-5 max-w-2xl text-sm sm:text-base md:text-lg leading-7 sm:leading-8 text-charcoal"
+            >
               Temukan hunian modern untuk keluarga muda dengan DP ringan,
               cicilan terjangkau, dan proses KPR yang mudah. Bekasi, Bogor,
               Depok, Tangerang - semua ada di sini.
-            </p>
+            </motion.p>
 
-            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+              className="mt-6 sm:mt-8 flex flex-col gap-3 sm:gap-4 sm:flex-row"
+            >
               <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 font-semibold text-white shadow-sm hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                className="group inline-flex min-h-11 sm:min-h-12 items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 font-semibold text-white shadow-md hover:shadow-lg hover:bg-primary-dark hover:scale-[1.02] active:scale-[0.98] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
               >
                 <WhatsAppIcon />
-                Chat WhatsApp Sekarang
+                <span>Chat WhatsApp Sekarang</span>
               </a>
               <a
                 href="#unit-rumah"
-                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-primary/25 bg-white px-6 py-3 font-semibold text-primary hover:border-primary hover:bg-primary-light/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                className="group inline-flex min-h-11 sm:min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-primary/25 bg-white px-6 py-3 font-semibold text-primary hover:border-primary hover:bg-primary-light/50 hover:scale-[1.02] active:scale-[0.98] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
               >
-                Lihat Unit Rumah
-                <ArrowRight className="h-4 w-4" />
+                <span>Lihat Unit Rumah</span>
+                <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </a>
-            </div>
+            </motion.div>
 
-            <div className="mt-10 grid gap-4 sm:grid-cols-3">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.5 }}
+              className="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4"
+            >
               {[
                 "Konsultasi awal tanpa biaya",
                 "Dibantu survei sampai akad",
                 "Pilihan unit di Jabodetabek",
-              ].map((item) => (
-                <div
+              ].map((item, index) => (
+                <motion.div
                   key={item}
-                  className="rounded-2xl border border-white/70 bg-white/80 p-4 shadow-sm backdrop-blur"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4, delay: 0.6 + index * 0.1 }}
+                  className="group rounded-2xl border border-white/70 bg-white/80 p-3.5 sm:p-4 shadow-sm backdrop-blur hover:shadow-md hover:border-primary/20 hover:bg-white/95 transition-all"
                 >
-                  <p className="text-sm font-semibold text-navy">{item}</p>
-                </div>
+                  <p className="text-xs sm:text-sm font-semibold text-navy leading-relaxed">
+                    {item}
+                  </p>
+                </motion.div>
               ))}
-            </div>
-          </div>
+            </motion.div>
+          </motion.div>
 
-          <div className="relative">
-            <div className="absolute -left-4 top-10 h-32 w-32 rounded-full bg-primary/10 blur-3xl" />
-            <div className="absolute -right-6 bottom-0 h-40 w-40 rounded-full bg-gold/10 blur-3xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white p-3 shadow-soft">
-              <div className="relative overflow-hidden rounded-[1.5rem]">
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.7, delay: 0.3 }}
+            className="relative mt-8 lg:mt-0"
+          >
+            <div className="absolute -left-4 top-10 h-32 w-32 sm:h-40 sm:w-40 rounded-full bg-primary/10 blur-3xl animate-slow-pulse" />
+            <div className="absolute -right-6 bottom-0 h-40 w-40 sm:h-48 sm:w-48 rounded-full bg-gold/10 blur-3xl animate-slow-pulse" />
+            <motion.div
+              whileHover={{ scale: 1.02 }}
+              transition={{ duration: 0.3 }}
+              className="relative overflow-hidden rounded-[1.5rem] sm:rounded-[2rem] border border-white/70 bg-white p-2 sm:p-3 shadow-soft hover:shadow-lg transition-shadow"
+            >
+              <div className="relative overflow-hidden rounded-[1rem] sm:rounded-[1.5rem]">
                 <Image
                   src="/images/hero-house.jpg"
                   alt="Rumah minimalis modern Virello Property dengan taman asri"
@@ -95,13 +147,17 @@ export default function HeroSection() {
                   className="h-auto w-full object-cover"
                 />
               </div>
-              <Badge className="absolute left-6 top-6">DP Ringan</Badge>
-              <Badge className="absolute bottom-6 left-6">KPR Mudah</Badge>
-              <Badge className="absolute right-6 top-1/2 -translate-y-1/2">
+              <Badge className="absolute left-4 sm:left-6 top-4 sm:top-6 shadow-md">
+                DP Ringan
+              </Badge>
+              <Badge className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 shadow-md">
+                KPR Mudah
+              </Badge>
+              <Badge className="absolute right-4 sm:right-6 top-1/2 -translate-y-1/2 shadow-md">
                 Lokasi Strategis
               </Badge>
-            </div>
-          </div>
+            </motion.div>
+          </motion.div>
         </div>
       </div>
     </section>
